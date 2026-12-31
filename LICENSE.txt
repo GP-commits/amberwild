@@ -1,0 +1,39 @@
+Amberwild
+Copyright (C) 2026 GP-commits
+
+Code and configuration
+
+All Lua and Python files, mod.conf and settingtypes.txt are licensed under the GNU
+General Public License, version 3 only (SPDX GPL-3.0-only).
+
+This program is free software. You can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation, version 3 of the License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+more details. The full license is included in LICENSES/GPL-3.0-only.txt
+and is available at https://www.gnu.org/licenses/gpl-3.0.html
+
+Artwork and documentation
+
+The models, animations, textures, icons, portraits, preview images and documentation
+are licensed under the Creative Commons Attribution-ShareAlike 4.0
+International license (SPDX CC-BY-SA-4.0). Credit Amberwild by GP-commits,
+retain the license and credit notices, and indicate changes. When sharing
+adaptations of these works, use the same license or a compatible license
+as specified in the legal terms. See LICENSES/CC-BY-SA-4.0.txt or
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Credits and AI disclosure
+
+GP-commits directed the project and chose the design and gameplay features.
+OpenAI Codex generated code, documentation and the scripts used to create
+the voxel models, textures, icons and animations. OpenAI image generation
+was used for concept development. Blender was used to render the project
+artwork, including the portraits and the preview. The preview uses rendered
+DejaVu lettering. No font files are bundled.
+
+Luanti, Minetest Game and the optional animal packs are separate projects.
+They are not distributed in this package.

@@ -1,0 +1,7 @@
+amberwild_natural_spawn (Enable natural spawning) bool true
+amberwild_spawn_cap (Nearby population limit) int 8 0 32
+amberwild_milk_interval (Seconds between milk collections) int 180 1 86400
+amberwild_hunting (Allow hunting) bool true
+amberwild_wild_hunting (Let untamed predators hunt on their own) bool true
+amberwild_extra_prey (Additional huntable wild animals, comma-separated mod:name IDs) string
+amberwild_wildlife (Natural spawns of hares and quail) enum auto auto,on,off
